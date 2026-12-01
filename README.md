@@ -1,4 +1,4 @@
-# Menjelaskan Trading Dengan Analogi Sepak Bola ⚽️
+# Menjelaskan Trading Dengan Analogi Perang Saldo 💵
 
 ## Pendahuluan
 
