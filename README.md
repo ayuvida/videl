@@ -10,3 +10,6 @@ Seseorang yang melakukan transaksi dan tindakan order buy dan sell di pasar keua
 
 Mengenal MTabrani Metode Tinggi atas bawah rendah awal nilai inti
 Fungsi dan manfaat mengenal MTabrani adalah trading bisa dilakukan tanpa menggunakan banyak indikator
+
+1. Busur yang ditarik yang paling mundur, akan melesat yang paling jauh
+2. Trading adalah perang saldo, kepentingan yang utama dalam perang adalah menang
