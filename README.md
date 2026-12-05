@@ -13,5 +13,5 @@ Fungsi dan manfaat mengenal MTabrani adalah trading bisa dilakukan tanpa menggun
 
 1. Busur yang ditarik yang paling mundur, akan melesat yang paling jauh
 2. Trading adalah perang saldo, kepentingan yang utama dalam perang adalah menang
-
+3. Sabit harga atas sampai harga tinggi, sabit harga bawah harga bawah.
 Tahun 2026 membanguntim trading dengan target 4% perhari, modal awal 1jt bisa sampai menjadi $1400 pada bulan juli 2026.
