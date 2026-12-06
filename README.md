@@ -16,6 +16,8 @@ Fungsi dan manfaat mengenal MTabrani adalah trading bisa dilakukan tanpa menggun
 3. Sabit harga atas sampai harga tinggi, sabit harga bawah harga bawah.
 4. Menerjang harga tinggi, menerjang harga rendah
 5. Menembus level harga tinggi, menembus harga rendah
+6. Terbang, Terjun, Merayap
+7. Landasan tinggi, atas, neto, bawah, rendah
 
    https://www.gutenberg.org/ebooks/4359 Pasar Uang Abstrak
 Tahun 2026 membanguntim trading dengan target 4% perhari, modal awal 1jt bisa sampai menjadi $1400 pada bulan juli 2026.
