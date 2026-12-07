@@ -18,6 +18,7 @@ Fungsi dan manfaat mengenal MTabrani adalah trading bisa dilakukan tanpa menggun
 5. Menembus level harga tinggi, menembus harga rendah
 6. Terbang, Terjun, Merayap
 7. Landasan tinggi, atas, neto, bawah, rendah
+8. Besok Selasa Wage tanggal 8 Desember 2026 kita mulai praktek bisnis minyak goreng
 
    https://www.gutenberg.org/ebooks/4359 Pasar Uang Abstrak
 Tahun 2026 membanguntim trading dengan target 4% perhari, modal awal 1jt bisa sampai menjadi $1400 pada bulan juli 2026.
