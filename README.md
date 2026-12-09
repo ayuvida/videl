@@ -1,4 +1,6 @@
-# Menjelaskan Trading Dengan Analogi Perang Saldo 💵
+# Menjelaskan Trading Dengan Analogi Perang/Rebutan Saldo 💵
+
+https://cloudflare.pay/?handle=videl
 
 ## Pendahuluan
 
